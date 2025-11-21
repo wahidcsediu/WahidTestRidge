@@ -1,0 +1,5 @@
+{
+  "name": "Ridge Park CRM",
+  "description": "A high-performance, aesthetic Real Estate CRM with Admin and Agent dashboards. Features role-based access, dark/red themed UI, and simulation of a full-stack environment.",
+  "requestFramePermissions": []
+}
